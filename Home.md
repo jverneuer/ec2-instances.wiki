@@ -9,3 +9,7 @@
 | t3.large | 2 | 8.0 | 30% | 36 | 2.05 |
 | t3.xlarge | 4 | 16.0 | 40% | 96 | 2.05 |
 | t3.2xlarge | 8 | 32.0 | 40% | 192 | 2.05 |
+
+source: 
+[t3 product details](https://aws.amazon.com/ec2/instance-types/t3/#Product_Details)
+[T3 on demand pricing](https://aws.amazon.com/ec2/pricing/on-demand/?refid=em_98735)
